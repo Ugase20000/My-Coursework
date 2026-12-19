@@ -1,6 +1,12 @@
-# This is course work
+# This is course work<img width="940" height="469" alt="image" src="https://github.com/user-attachments/assets/180fb1f4-b0a2-4356-891f-e46cc058a5eb" />
+<img width="1017" height="451" alt="image" src="https://github.com/user-attachments/assets/a9750570-0380-4523-92a1-8b1ca424a226" /><img width="975" height="476" alt="image" src="https://github.com/user-attachments/assets/16da0aeb-b3bb-406c-bff1-75df084deaf5" />
+<img width="769" height="560" alt="image" src="https://github.com/user-attachments/assets/2c5e620e-3061-4fe4-9937-7240754bd935" />
+<img width="900" height="626" alt="image" src="https://github.com/user-attachments/assets/5b93ee6e-5111-4e8f-af73-66e058c8da0c" />
 
-## my coursework
+
+
+## my coursework<img width="607" height="353" alt="image" src="https://github.com/user-attachments/assets/e3aff859-f0de-4291-ac6b-a48df65bfc55" />
+
 Thsi is for documentation 
 
 <img width="626" height="380" alt="Screenshot 2026-12-19 000432" src="https://github.com/user-attachments/assets/8148a115-0a28-4b3c-80c8-1df276bcd8ea" />
