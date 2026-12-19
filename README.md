@@ -5,7 +5,7 @@
 
 
 
-## my coursework<img width="607" height="353" alt="image" src="https://github.com/user-attachments/assets/e3aff859-f0de-4291-ac6b-a48df65bfc55" />
+## my coursework<img
 
 Thsi is for documentation 
 
