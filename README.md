@@ -1,5 +1,5 @@
 # This is course work<img width="940" height="469" alt="image" src="https://github.com/user-attachments/assets/180fb1f4-b0a2-4356-891f-e46cc058a5eb" />
-<img width="1017" height="451" alt="image" src="https://github.com/user-attachments/assets/a9750570-0380-4523-92a1-8b1ca424a226" /><img width="975" height="476" alt="image" src="https://github.com/user-attachments/assets/16da0aeb-b3bb-406c-bff1-75df084deaf5" />
+
 
 
 
