@@ -45,7 +45,11 @@ Thsi is for documentation
 <img width="709" height="326" alt="image" src="https://github.com/user-attachments/assets/8c6cacdf-64eb-4d7d-9600-0899b0509fdf" />
 <img width="804" height="569" alt="image" src="https://github.com/user-attachments/assets/a399988f-1841-49d7-bd50-f00559e8a531" />
 
+<img width="432" height="312" alt="Picture1" src="https://github.com/user-attachments/assets/693bf94f-bee9-49d9-b706-e1866fdbf021" />
 
+<img width="432" height="289" alt="Picture2" src="https://github.com/user-attachments/assets/25fc8180-049b-43ee-995e-dc6e7dbabc5d" />
+
+<img width="432" height="387" alt="Picture3" src="https://github.com/user-attachments/assets/1f760543-5a0d-4b51-bd79-e8a2238ecdcd" />
 
 
 
