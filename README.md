@@ -9,11 +9,41 @@
 
 Thsi is for documentation 
 
+
 <img width="626" height="380" alt="Screenshot 2026-12-19 000432" src="https://github.com/user-attachments/assets/8148a115-0a28-4b3c-80c8-1df276bcd8ea" />
 
 
 
 
+
+
+<img width="607" height="353" alt="image" src="https://github.com/user-attachments/assets/e5f1a0f0-52de-4b54-a31e-1ab999959d27" />
+
+<img width="940" height="469" alt="image" src="https://github.com/user-attachments/assets/0c119e0a-3aa8-47fa-88d9-04960a6ec2ba" />
+
+
+<img width="714" height="216" alt="image" src="https://github.com/user-attachments/assets/086ae166-eed1-49c3-a272-1bd45ca22591" />
+<img width="575" height="201" alt="image" src="https://github.com/user-attachments/assets/849d8515-5a93-41f9-be60-6070f294cc5d" />
+<img width="940" height="247" alt="image" src="https://github.com/user-attachments/assets/16af8616-ad4f-47c3-bb9f-be6a6d0fc8d7" />
+
+<img width="940" height="605" alt="image" src="https://github.com/user-attachments/assets/bfeb0761-1d2f-4455-9202-dc008a8c2919" />
+
+
+<img width="1017" height="451" alt="image" src="https://github.com/user-attachments/assets/f976bef6-8688-463e-94c0-b1dbba532a02" />
+<img width="975" height="476" alt="image" src="https://github.com/user-attachments/assets/978f496e-db47-4942-9079-32128abf7d4c" />
+
+<img width="1081" height="829" alt="image" src="https://github.com/user-attachments/assets/e58d65e4-7ccb-4de2-a886-720321633941" />
+
+<img width="940" height="631" alt="image" src="https://github.com/user-attachments/assets/c7fcc3f8-1e50-4525-995c-b2ff1341f601" />
+
+
+<img width="769" height="560" alt="image" src="https://github.com/user-attachments/assets/0fb248e7-7ab9-4745-88ae-3cb193982539" />
+
+<img width="779" height="585" alt="image" src="https://github.com/user-attachments/assets/d2af16bc-8974-47c6-a28b-712dd85b21dd" />
+
+<img width="940" height="412" alt="image" src="https://github.com/user-attachments/assets/86f3e9ba-fedd-4296-92ed-cf7a50b28369" />
+<img width="709" height="326" alt="image" src="https://github.com/user-attachments/assets/8c6cacdf-64eb-4d7d-9600-0899b0509fdf" />
+<img width="804" height="569" alt="image" src="https://github.com/user-attachments/assets/a399988f-1841-49d7-bd50-f00559e8a531" />
 
 
 
